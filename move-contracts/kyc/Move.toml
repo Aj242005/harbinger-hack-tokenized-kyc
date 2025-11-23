@@ -1,0 +1,13 @@
+[package]
+name = "kyc"
+version = "0.0.1"
+edition = "2024"       
+published-at = "0x0"
+
+[dependencies]
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "framework/devnet" }
+
+[addresses]
+kyc = "0x0"
+std="0x1"
+gov_id = "0x0"

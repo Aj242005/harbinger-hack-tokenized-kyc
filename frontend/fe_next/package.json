@@ -1,0 +1,48 @@
+{
+  "name": "kyc-sui-ipfs-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@mysten/sui.js": "^0.54.1",
+    "@mysten/wallet-kit": "^0.7.7",
+    "@tailwindcss/forms": "^0.5.10",
+    "@tailwindcss/vite": "^4.1.10",
+    "@tanstack/react-query": "^5.80.7",
+    "@tensorflow/tfjs": "^4.22.0",
+    "@tensorflow/tfjs-core": "^4.22.0",
+    "@tensorflow/tfjs-node": "^4.22.0",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@vladmandic/face-api": "^1.7.15",
+    "autoprefixer": "^10.0.1",
+    "axios": "^1.10.0",
+    "canvas": "^3.1.2",
+    "eslint": "^8",
+    "eslint-config-next": "14.0.4",
+    "face-api.js": "^0.20.0",
+    "file-saver": "^2.0.5",
+    "form-data": "^4.0.3",
+    "fs": "^0.0.1-security",
+    "lucide-react": "^0.515.0",
+    "next": "^14.2.30",
+    "postcss": "^8",
+    "react": "^18",
+    "react-dom": "^18",
+    "tailwindcss": "^3.4.17",
+    "tesseract.js": "^6.0.1",
+    "tfjs-image-recognition-base": "^0.6.0",
+    "typescript": "^5"
+  },
+  "devDependencies": {
+    "@types/eslint": "^8",
+    "@types/node": "^24.0.1",
+    "eslint-config-prettier": "^9.0.0",
+    "prettier": "^3.0.0"
+  }
+}

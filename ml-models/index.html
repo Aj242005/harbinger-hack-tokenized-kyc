@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>KYC Face Match</title>
+  <!-- Change to browser-compatible CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@vladmandic/face-api@1/dist/face-api.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@4/dist/tesseract.min.js"></script>
+  <script defer src="script.js"></script>
+  <script defer src="ocr.js"></script>
+  <style>
+    body { font-family: Arial; text-align: center; margin-top: 30px; }
+    canvas, video, img { margin: 10px; max-width: 300px; }
+  </style>
+</head>
+
+<body>
+  <h2>KYC Verification</h2>
+  <p><strong>1. Upload ID Image</strong></p>
+  <input type="file" id="idImageInput" accept="image/*"><br>
+  <img id="idImage" />
+
+  <p><strong>2. Start Webcam</strong></p>
+  <button id="startWebcam">Enable Webcam</button>
+  <video id="webcam" autoplay muted style="display: none;"></video><br>
+  <button id="verifyBtn" disabled>Verify Face</button>
+  <h3 id="result"></h3>
+
+  <p><strong>3. Enter Your Details</strong></p>
+  <label>Name: <input type="text" id="userName" /></label><br>
+  <label>Date of Birth (DD/MM/YYYY): <input type="text" id="userDob" /></label><br>
+  <label>ID Number: <input type="text" id="userIdNumber" /></label><br>
+  <!-- <label>Father's Name: <input type="text" id="userFather" /></label><br><br> -->
+
+  <p><strong>4. Extract Text from ID</strong></p>
+  <button id="extractBtn">Submit Details</button>
+  <pre id="ocrOutput"></pre>
+
+  <p><strong>5. Run KYC Check</strong></p>
+  <button id="compareBtn">Verify KYC</button>
+  <h3 id="compareResult"></h3>
+  <h2 id="kycStatus"></h2>
+</body>
+</html>

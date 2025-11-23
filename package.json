@@ -1,0 +1,28 @@
+{
+  "name": "kyc-and-onboarding",
+  "version": "1.0.0",
+  "description": "KYC and onboarding system with Sui blockchain integration",
+  "type": "module",
+  "scripts": {
+    "dev": "cd frontend/fe_next && npm run dev",
+    "build": "cd frontend/fe_next && npm run build",
+    "start": "cd frontend/fe_next && npm start",
+    "hash": "cd hashing_temp && node hash.js",
+    "store": "cd hashing_temp && node store.js",
+    "read": "cd hashing_temp && node read.js"
+  },
+  "dependencies": {
+    "@mysten/sui": "^1.36.0",
+    "@mysten/sui.js": "^0.54.1",
+    "@mysten/bcs": "^0.11.1",
+    "@mysten/walrus": "^0.2.3",
+    "dotenv": "^17.2.0",
+    "tailwindcss": "^4.1.10",
+    "tesseract.js": "^6.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "@tailwindcss/vite": "^4.1.10"
+  }
+}
